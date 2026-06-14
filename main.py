@@ -1,0 +1,4 @@
+from summarizer import summarize
+
+text="Python is a high-level programming language.     It is widely used in data science and web development. Python is known for its simple and readable syntax. Many beginners prefer Python as their first language. It supports multiple programming paradigms. Python has a large standard library. It allows developers to write code quickly. Python is used in artificial intelligence projects. It is also popular in machine learning applications. Web frameworks like Django are built using Python. Flask is another lightweight Python framework. Python has strong community support. It runs on many operating systems. Python code is easy to debug and maintain. Many companies use Python for backend systems. It is also used in automation and scripting. Python continues to grow in popularity every year. It is considered one of the easiest languages to learn."
+print(summarize(text))
